@@ -1,0 +1,37 @@
+# SBT / Build artifacts
+target/
+project/target/
+project/project/
+.bsp/
+build/
+
+# Generated RTL & memory init binaries
+*.v
+*.sv
+*.bin
+
+# SpinalHDL simulation workspace & waveforms
+simWorkspace/
+*.vcd
+*.fst
+*.gtkw
+
+# Vivado artifacts
+*.jou
+*.log
+*.str
+.Xil/
+vivado_project/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# macOS / OS
+.DS_Store
+Thumbs.db
